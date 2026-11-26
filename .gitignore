@@ -1,0 +1,34 @@
+# ROS 2 generated files
+build/
+install/
+log/
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large terrain datasets
+*.tif
+*.tiff
+*.dem
+*.img
+*.hgt
+*.vrt
+*.las
+*.laz
+
+# Simulation data
+*.bag
+*.db3
+
+# Gazebo
+.gazebo/
+
+# Generated Jezero terrain assets
+*.aux.xml
+jezero_hirise_scripts/jezero_hirise_512m/jezero_terrain/media/*.png
+
+# Generated navigation map
+dev_ws/src/mob_bot_gazebo_harmonic/mob_bot/maps/*.pgm

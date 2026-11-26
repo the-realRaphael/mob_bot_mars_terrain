@@ -1,0 +1,53 @@
+{
+  "grid": 513,
+  "spacing_m": 1.0,
+  "size_m": 512.0,
+  "relief_m": 72.43396241345499,
+  "source_min_elev_m": -2552.926149570012,
+  "ground_z_at_origin": 4.7979855007060905,
+  "peak_xy": [
+    -256.0,
+    256.0
+  ],
+  "peak_z": 72.43396241345499,
+  "craters": 0,
+  "rocks_total": 0,
+  "rocks_baked": 0,
+  "rocks_mesh": 0,
+  "rock_area_fraction": 0.0,
+  "rock_model_fraction": 0.0,
+  "args": {
+    "dem": "/home/rakib-hassan/ros/jezero_hirise_scripts/JEZ_hirise_soc_006_DTM_MOLAtopography_DeltaGeoid_1m_Eqc_latTs0_lon0.tif",
+    "out": "jezero_hirise_512m",
+    "size": 512.0,
+    "res": 1.0,
+    "center_lonlat": [
+      77.4298,
+      18.4663
+    ],
+    "center_xy": null,
+    "lon0": 0.0,
+    "radius": 3396190.0,
+    "eqc_lat_ts": 0.0,
+    "no_eqc_correct": false,
+    "detail_rms": 0.04,
+    "hurst": 0.8,
+    "crater_density": 20.0,
+    "crater_dmin": 3.0,
+    "crater_dmax": 40.0,
+    "crater_slope": 2.0,
+    "crater_depth_ratio": 0.15,
+    "rock_k": 0.03,
+    "rock_dmin": 0.4,
+    "rock_dmax": 3.0,
+    "mesh_rock_min": 0.6,
+    "max_rocks": 60000,
+    "sun_elev": 45.0,
+    "sun_az": 225.0,
+    "gravity": 3.71,
+    "flip_y": false,
+    "no_marker": false,
+    "no_synthetic_features": true,
+    "seed": 0
+  }
+}

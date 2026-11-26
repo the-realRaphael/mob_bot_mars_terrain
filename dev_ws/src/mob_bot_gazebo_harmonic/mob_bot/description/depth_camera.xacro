@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <joint name="depth_camera_joint" type="fixed">
+    <parent link="chassis"/><child link="depth_camera_link"/>
+    <origin xyz="0.305 0 0.08" rpy="0 0 0"/>
+  </joint>
+  <link name="depth_camera_link">
+    <visual><geometry><box size="0.03 0.04 0.03"/></geometry><material name="red"/></visual>
+    <collision><geometry><box size="0.03 0.04 0.03"/></geometry></collision>
+    <xacro:inertial_box mass="0.05" x="0.03" y="0.04" z="0.03"><origin xyz="0 0 0"/></xacro:inertial_box>
+  </link>
+  <joint name="depth_camera_optical_joint" type="fixed">
+    <parent link="depth_camera_link"/><child link="depth_camera_optical_frame"/>
+    <origin xyz="0 0 0" rpy="-${pi/2} 0 -${pi/2}"/>
+  </joint>
+  <link name="depth_camera_optical_frame"/>
+  <gazebo reference="depth_camera_link">
+    <sensor name="depth_camera" type="depth_camera">
+      <pose>0 0 0 0 0 0</pose><topic>/camera</topic><update_rate>10</update_rate>
+      <camera><horizontal_fov>1.089</horizontal_fov>
+        <image><width>640</width><height>480</height><format>R8G8B8</format></image>
+        <clip><near>0.1</near><far>8.0</far></clip>
+      </camera>
+    </sensor>
+  </gazebo>
+</robot>

@@ -1,0 +1,4 @@
+cd ~/ros/jezero_hirise_scripts
+source .venv/bin/activate
+cd ~/ros/jezero_hirise_scripts/jezero_hirise_512m
+./launch.sh

@@ -1,0 +1,12 @@
+source /opt/ros/jazzy/setup.bash
+source ~/ros/dev_ws/install/setup.bash
+export GZ_SIM_RESOURCE_PATH="/home/rakib-hassan/ros/jezero_hirise_scripts/jezero_hirise_512m:$GZ_SIM_RESOURCE_PATH"
+ros2 launch mob_bot launch_sim.launch.py \
+world:=/home/rakib-hassan/ros/jezero_hirise_scripts/jezero_hirise_512m/jezero_world.sdf \
+x:=0.0 y:=0.0 z:=5.0
+
+
+
+source /opt/ros/jazzy/setup.bash
+source ~/ros/dev_ws/install/setup.bash
+ros2 run teleop_twist_keyboard teleop_twist_keyboard

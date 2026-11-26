@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="jezero_terrain">
+    <static>true</static>
+    <link name="link">
+      <collision name="collision">
+        <geometry><heightmap>
+          <uri>model://jezero_terrain/media/jezero_dem.tif</uri>
+          <size>512 512 72.4340</size>
+          <pos>0 0 0</pos>
+        </heightmap></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><heightmap>
+          <uri>model://jezero_terrain/media/jezero_dem.tif</uri>
+          <size>512 512 72.4340</size>
+          <pos>0 0 0</pos>
+          <texture>
+            <size>512</size>
+            <diffuse>model://jezero_terrain/media/hirise_orthomosaic.png</diffuse>
+            <normal>model://jezero_terrain/media/normal.png</normal>
+          </texture>
+        </heightmap></geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

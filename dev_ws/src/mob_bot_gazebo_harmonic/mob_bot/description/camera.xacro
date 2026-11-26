@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <!-- Optional RGB camera. Do not include this together with depth_camera.xacro
+       unless its links/joints are renamed to avoid duplicate names. -->
+  <joint name="rgb_camera_joint" type="fixed"><parent link="chassis"/><child link="rgb_camera_link"/><origin xyz="0.305 0 0.08"/></joint>
+  <link name="rgb_camera_link"><visual><geometry><box size="0.03 0.04 0.03"/></geometry><material name="red"/></visual></link>
+  <joint name="rgb_camera_optical_joint" type="fixed"><parent link="rgb_camera_link"/><child link="rgb_camera_optical_frame"/><origin rpy="-${pi/2} 0 -${pi/2}"/></joint>
+  <link name="rgb_camera_optical_frame"/>
+  <gazebo reference="rgb_camera_link"><sensor name="rgb_camera" type="camera"><topic>/rgb_camera</topic><update_rate>10</update_rate><camera><horizontal_fov>1.089</horizontal_fov><image><width>640</width><height>480</height><format>R8G8B8</format></image><clip><near>0.05</near><far>8.0</far></clip></camera></sensor></gazebo>
+</robot>

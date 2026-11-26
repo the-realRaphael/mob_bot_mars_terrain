@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <world name="jezero">
+    <physics name="mars_physics" type="ode">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu"/>
+    <gravity>0 0 -3.71</gravity>
+    <scene>
+      <ambient>0.35 0.28 0.24 1</ambient>
+      <background>0.78 0.62 0.50 1</background>
+      <shadows>true</shadows>
+    </scene>
+    <light type="directional" name="sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 100 0 0 0</pose>
+      <diffuse>1 0.95 0.88 1</diffuse>
+      <specular>0.3 0.3 0.3 1</specular>
+      <direction>0.5000 0.5000 -0.7071</direction>
+    </light>
+    <include><uri>model://jezero_terrain</uri><name>jezero_terrain</name></include>
+  <model name="peak_marker">
+    <static>true</static>
+    <pose>-256.000 256.000 75.434 0 0 0</pose>
+    <link name="link"><visual name="v">
+      <geometry><cylinder><radius>0.15</radius><length>6</length></cylinder></geometry>
+      <material><ambient>1 0 0 1</ambient><diffuse>1 0 0 1</diffuse></material>
+    </visual></link>
+  </model>
+  </world>
+</sdf>
